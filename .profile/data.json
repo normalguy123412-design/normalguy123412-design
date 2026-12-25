@@ -1,5 +1,5 @@
 {
- "key": "2ac6800d",
+ "key": "3234310e",
  "stars": 0,
  "contributions": 7,
  "repos": 3,
@@ -117,9 +117,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
